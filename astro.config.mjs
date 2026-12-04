@@ -4,6 +4,8 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   site: "https://www.serruriertoulouse.fr",
+  // Astro 7 passe par défaut à compressHTML: "jsx", qui retire des espaces entre éléments inline ; on garde le rendu d'Astro 6
+  compressHTML: true,
   vite: {
     resolve: {
       tsconfigPaths: true,
