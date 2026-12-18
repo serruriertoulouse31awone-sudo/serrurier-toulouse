@@ -9,6 +9,7 @@ export function createLocationFaq(location: LocationConfig): FaqItem[] {
   const nearby = location.nearbyCities.join(", ");
 
   return [
+    ...(location.localFaq ?? []),
     {
       question: `Combien coûte l'intervention d'un serrurier à ${location.city} ?`,
       answer:

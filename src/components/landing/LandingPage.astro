@@ -266,6 +266,19 @@ const heroVideoPosterSrcset = "/video/vignette-640.webp 640w, /video/vignette-10
       </section>
       
       
+      {location.local && (
+        <section id="quartiers">
+          <div class="section-inner reveal">
+            <span class="section-tag">{location.city}, quartier par quartier</span>
+            <h2 class="section-title">{location.local.title}<br /><span class="gold">{location.local.highlight}</span></h2>
+            {location.local.paragraphs.map((p) => <p class="location-section-text">{p}</p>)}
+            <ul class="local-quartiers" aria-label={`Quartiers desservis à ${location.city}`}>
+              {location.local.quartiers.map((q) => <li>{q}</li>)}
+            </ul>
+          </div>
+        </section>
+      )}
+
       <section id="methodes">
         <div class="section-inner">
           <div class="reveal" style="text-align: center">

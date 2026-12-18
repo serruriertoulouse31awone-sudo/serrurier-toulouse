@@ -280,6 +280,10 @@
   #solution { padding:4rem 0; }
   .solution-inner { display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:center; }
   .location-section-text { max-width:560px; color:var(--violet-text); font-size:.96rem; line-height:1.75; margin-top:1rem; }
+  #quartiers { padding:4rem 0; }
+  #quartiers .location-section-text { max-width:760px; }
+  .local-quartiers { list-style:none; display:flex; flex-wrap:wrap; gap:.6rem; margin-top:1.8rem; max-width:760px; }
+  .local-quartiers li { font-size:.85rem; font-weight:600; color:var(--violet-dark); background:rgba(132,77,251,.08); border:1px solid rgba(132,77,251,.25); padding:.4rem .9rem; border-radius:999px; }
   .solution-list { list-style:none; margin-top:2rem; display:flex; flex-direction:column; gap:1.2rem; }
   .solution-list li { display:flex; align-items:center; gap:1rem; font-size:1rem; color:var(--violet-dark); }
   .solution-list .dot { width:10px; height:10px; background:var(--violet-mid); border-radius:50%; flex-shrink:0; box-shadow:0 0 8px rgba(132,77,251,.4); }

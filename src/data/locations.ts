@@ -15,6 +15,14 @@ export type LocationConfig = {
   nearbyCities: string[];
   neighboringSlugs: string[];
   footerLabel: string;
+  /** Contenu propre à la ville (évite les pages satellites identiques). */
+  local?: {
+    title: string;
+    highlight: string;
+    paragraphs: string[];
+    quartiers: string[];
+  };
+  localFaq?: { question: string; answer: string }[];
 };
 
 export const locations: LocationConfig[] = [
@@ -82,9 +90,9 @@ export const locations: LocationConfig[] = [
     slug: "serrurier-colomiers",
     city: "Colomiers",
     url: "/serrurier-colomiers",
-    title: "Serrurier à Colomiers | Dépannage serrurerie 7j/7",
+    title: "Serrurier à Colomiers 24h/24 : tous quartiers, prix annoncé",
     description:
-      "Serrurier à Colomiers disponible 24h/24 et 7j/7 pour dépannage urgent, porte claquée, serrure cassée ou changement de cylindre. Tarif annoncé avant intervention.",
+      "Serrurier à Colomiers 24h/24 : porte claquée en immeuble, serrure multipoints en pavillon, locaux d'En Jacca. Centre, Gare, Perget, Naspe. Prix annoncé avant.",
     heroTitle: "SOS SERRURIER À COLOMIERS",
     heroSub: "Vous êtes bloqué à Colomiers ?",
     heroTagline: "Dépannage serrurerie à Colomiers et dans l'Ouest toulousain 24h/24, 7j/7.",
@@ -94,9 +102,48 @@ export const locations: LocationConfig[] = [
     urgencyZoneText: "Technicien disponible vers Colomiers, Airbus, Tournefeuille et Blagnac. Délai actuel : moins de 30 min.",
     reassuranceText:
       "À Colomiers, le dépannage est expliqué avant intervention afin de garder le contrôle sur le prix et la solution.",
-    nearbyCities: ["Tournefeuille", "Blagnac", "Toulouse", "Cugnaux", "Pibrac"],
+    nearbyCities: ["Tournefeuille", "Blagnac", "Toulouse", "Pibrac", "Cornebarrieu", "Plaisance-du-Touch"],
     neighboringSlugs: ["serrurier-tournefeuille", "serrurier-blagnac", "", "serrurier-cugnaux"],
     footerLabel: "Colomiers",
+    local: {
+      title: "UN SERRURIER QUI CONNAÎT",
+      highlight: "COLOMIERS",
+      paragraphs: [
+        "Colomiers ne se loge pas partout de la même façon. Le cœur de la ville, bâti entre 1960 et 1975, compte surtout des immeubles : portes palières, cylindres européens, portes blindées d'origine dont certaines pièces ne se trouvent plus en magasin. Sur les hauteurs de l'ouest, les lotissements et résidences plus récents ont plutôt des portes d'entrée à serrure multipoints, un portail et une porte de garage.",
+        "Au téléphone, on vous demande votre type de porte et de serrure. Cela permet de prévoir le bon matériel et de vous annoncer un prix juste avant de partir, que vous soyez en appartement près de la gare ou en maison vers Perget.",
+        "Côté professionnels, on intervient aussi sur les locaux de la zone d'En Jacca, des Ramassiers et du secteur aéronautique, à la limite de Blagnac : porte de local bloquée, cylindre à remplacer après le départ d'un salarié, serrure forcée.",
+      ],
+      quartiers: [
+        "Plein centre",
+        "Gare",
+        "Prat Couderc",
+        "Naspe Séléry",
+        "Perget Monturon",
+        "Falcou Fenassiers",
+        "Val d'Aran",
+        "En Jacca",
+        "Bascule Oratoire",
+        "Les Ramassiers",
+        "Parc aéronautique",
+      ],
+    },
+    localFaq: [
+      {
+        question: "Ma porte d'appartement a claqué dans un immeuble de Colomiers, que faire ?",
+        answer:
+          "Appelez-nous en précisant l'adresse, l'étage et s'il y a un digicode ou un interphone. Une porte palière simplement claquée s'ouvre le plus souvent sans casse. Si la clé est restée à l'intérieur ou cassée dans le cylindre, le serrurier vous le dit avant d'intervenir, avec le prix.",
+      },
+      {
+        question: "Intervenez-vous pour les entreprises d'En Jacca ou près du parc aéronautique ?",
+        answer:
+          "Oui. Ouverture de local, remplacement de cylindre, changement de serrure après une perte de clés ou un départ de salarié : le tarif est annoncé avant l'intervention, comme pour un particulier.",
+      },
+      {
+        question: "Que faire après une tentative d'effraction à Colomiers ?",
+        answer:
+          "Ne touchez à rien, prenez des photos de la porte et de la serrure, puis déposez plainte : votre assureur vous la demandera. Nous pouvons ensuite sécuriser l'accès le jour même et remplacer la serrure ou le cylindre abîmé.",
+      },
+    ],
   },
   {
     slug: "serrurier-blagnac",
